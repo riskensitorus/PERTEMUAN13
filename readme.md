@@ -2,7 +2,7 @@
 
 ## 👤 Identitas Pengembang
 - **Nama** : RISKEN SITORUS
-- **NIM** : 243303621292
+- **NIM** : 243303621264
 
 ---
 
@@ -86,7 +86,7 @@ Aplikasi ini dikembangkan sebagai pemenuhan Tugas Mingguan Misi 13 dengan fokus 
 ## Cara Menjalankan Secara Lokal
 1. **Clone repositori ini**:
    ```bash
-   git clone [https://github.com/tris-aja/geoprofile-pro.git](https://github.com/riskensitorus/PERTEMUAN13.git)
+   git clone [https://github.com/riskensitorus/PERTEMUAN13](https://github.com/riskensitorus/PERTEMUAN13)
    ```
 
 2. **Masuk ke direktori project**:
@@ -114,6 +114,6 @@ npx expo start
 ## Link Expo Snack
 
 Aplikasi ini dapat dicoba dan diinteraksikan secara langsung tanpa instalasi lokal melalui tautan resmi Expo berikut:
-👉 [hhttps://snack.expo.dev/@risken192/pertemuan13](https://snack.expo.dev/@risken192/pertemuan13)
+👉 [https://snack.expo.dev/@risken192/pertemuan13]https://snack.expo.dev/@risken192/pertemuan13)
 
 > 💡 **Nota Pengujian Snack:** Untuk menguji fungsionalitas fitur native (Kamera, Galeri, dan GPS) secara optimal pada tautan Snack, mohon pindai QR Code yang tersedia menggunakan aplikasi **Expo Go** pada perangkat HP fisik Anda, bukan melalui *Web Preview* browser laptop/PC.
